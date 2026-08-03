@@ -17,7 +17,7 @@
 ```python
 class Shobana:
     name       = "Shobana M"
-    location   = "Chennai, India"
+    location   = "Abu Dhabi, UAE"
     degree     = "B.E. Computer Science & Engineering"
     email      = "Shobanam135@gmail.com"
     portfolio  = "https://shobanam.journoportfolio.com/"
