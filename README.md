@@ -19,7 +19,7 @@ class Shobana:
     name       = "Shobana M"
     location   = "Abu Dhabi, UAE"
     degree     = "B.E. Computer Science & Engineering"
-    email      = "Shobanam135@gmail.com"
+    email      = "Shobanaks4212@gmail.com"
     portfolio  = "https://shobanam.journoportfolio.com/"
 
     stack = [
@@ -122,6 +122,21 @@ class Shobana:
 ## 💼 Work Experience
 
 <details>
+  <summary>🏢 <strong>Abirami Realty</strong> — Data Analyst · Full-time · Sep 2025 – Jul 2026 · Trichy, India · Hybrid</summary>
+
+> `Power BI` `Excel` `CRM Analytics` `Real Estate Analytics` `KPI Dashboards` `Workflow Automation`
+
+- Analysed real estate transactions, properties, projects, developers, and **pricing trends** using Excel and Power BI.
+- Maintained and analysed **CRM data** to track customer enquiries, lead sources, follow-ups, and sales conversions.
+- Built **Power BI dashboards and Excel reports** to monitor property sales, availability, pricing, and agent performance.
+- Cleaned and validated property and customer data to improve **reporting accuracy**.
+- Developed **KPIs and insights** to support property sales and investment decisions.
+- Automated customer enquiry acknowledgements and follow-up messages.
+- Automated the transfer of **enquiry form details into the CRM**, reducing manual data entry.
+
+</details>
+
+<details>
   <summary>🏢 <strong>DXC Technology</strong> — Sr Analyst III · Infrastructure Services (Analytics & Reporting) · Nov 2023 – Aug 2025 · Chennai, India</summary>
 
 > `Power BI` `DAX` `Power Query` `Python` `SQL Server` `Star Schema` `KPI Dashboards`
@@ -200,7 +215,7 @@ class Shobana:
 🌱 Currently Levelling Up:
   🤖 AI        →  LLM,Agentic Ai
   📊 Power BI  →  Advanced DAX, Power BI Service, Paginated Reports
-  ☁️  Azure    →  Azure Data Factory, Synapse Analytics, Data Lake
+  ☁️ Azure    →  Azure Data Factory, Synapse Analytics, Data Lake
   🤖 ML        →  Scikit-Learn, Feature Engineering, Predictive Analytics
   🐍 Python    →  PySpark, Advanced Pandas, Pipeline Automation
 ```
