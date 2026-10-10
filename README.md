@@ -226,7 +226,7 @@ class Shobana:
   <a href="https://www.linkedin.com/in/shobana-m-3542a933a">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:Shobanam135@gmail.com">
+  <a href="mailto:Shobanaks4212@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://shobanam.journoportfolio.com/">
